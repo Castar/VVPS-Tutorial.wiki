@@ -1,1 +1,1 @@
-이 모든 튜토리얼은 BreachNode 자산이며, 무단으로 복제될 수 없습니다. Ubuntu는 Canonical Ltd의 등록상표입니다. Minecraft는 Microsoft Studio의 등록상표입니다. 이 튜토리얼은 어떠한 보장도 포함되지 않으며, 이 튜토리얼로 인해 발생된 모든 손해는 BreachNode에서 책임지지 않습니다.
+이 모든 튜토리얼은 BreachNode 자산이며, 무단으로 복제될 수 없습니다. Ubuntu는 Canonical Ltd의 등록상표입니다. Minecraft는 Microsoft Studio의 등록상표입니다. 이 튜토리얼은 어떠한 보장도 포함되지 않으며, 이 튜토리얼로 인해 발생된 모든 손해는 BreachNode에서 책임지지 않습니다. 서비스에 대한 모든 문의는 support@breachnode.com 또는 전화 070-7752-2103으로 하실 수 있습니다.
