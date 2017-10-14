@@ -6,7 +6,7 @@
 
 먼저, 서버를 구동할 폴더를 먼저 만듭시다.
 
-    mkdir mcserver
+    mkdir mcserver & cd mcserver
 
 이제, 서버 Jar을 다운로드 받겠습니다.
 
