@@ -10,6 +10,7 @@ Pass parameters using POST form data.
 > {"result":"error","code":"NO_SERVER","reason":null}
 ## Reseller ID Mismatch
 Note: This may be occur when server was migrated. Just explain that to your customer.
+If it was occur, It will be noticed to current reseller!
 > {"result":"error","code":"RESELLER_ID_MISMATCH","reason":"SERVER_RESELLER_NAME, SERVER_RESELLER_URL"}
 # /create
 Create a new VVPS instance.
