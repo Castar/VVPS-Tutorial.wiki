@@ -1,4 +1,5 @@
 **Docs Version: 20171105-01**
+Pass parameters using POST form data.
 > Base URL: https://vvps.breachnode.com/api/
 # Common Errors
 ## API Key Error
