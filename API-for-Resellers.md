@@ -1,4 +1,4 @@
-**Docs Version: 20171105-01**
+**Docs Version: 20171105-02**
 Pass parameters using POST form data.
 > Base URL: https://vvps.breachnode.com/api/
 # Common Errors
@@ -37,7 +37,7 @@ VM ID. Will get when Create VM.
 ### Example
 >{"result":"success","console_ws_url":"wss:\/\/vp1.breachnode.com:6574\/59e2455b6d64f\/00da5c30851e7983c819ff0cdb0167ac","server_ip":"vp1.breachnode.com","ftp":{"host":"vp1.breachnode.com","user":"59e2455b6d64f","pass":"a0cd0629ad5345f6343356drf9368702","port":7002},"migration_allowed":"1"}
 ### Response Description
-> {"result":"success","console_ws_url":"Console WebSocket URL","server_ip":"Server IP","ftp":{"host":"FTP Hostname","user":"FTP Username","pass":"FTP Password","port":FTP Port},"migration_allowed":"If Allowed, 1, or not, 2"}
+> {"result":"success","console_ws_url":"Console WebSocket URL","server_ip":"Server IP","ftp":{"host":"FTP Hostname","user":"FTP Username","pass":"FTP Password","port":FTP Port},"migration_allowed":"If Allowed, 1, or not, 0"}
 # /migrate_allow
 Change migrate allowed flag.
 ## Parameters
