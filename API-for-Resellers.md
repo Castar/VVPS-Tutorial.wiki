@@ -45,7 +45,7 @@ API key from BreachNode.
 ### server
 VM ID. Will get when Create VM.
 ### allowed
-## To allow, put 1. Or not, put 0.
+To allow, put 1. Or not, put 0.
 ### Example
 > {"result":"success"}
 # /migrate
