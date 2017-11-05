@@ -67,3 +67,29 @@ This will occur if new and old reseller are same.
 > {"result":"success"}
 ### Response Description
 > {"result":"success"}
+# Webhook
+We will invoke web hook on your server once if there is any change or useful information.
+Make `webhook.php` on your registered url, and make these things.
+Please note, We will **NOT** consider your server response. We will just invoke it. If your server was failed to response, We'll do nothing.
+Check out our webhook url:
+> webhook.php?type=ACCESS_DENIED&server=dsfsdfsdfs&src_name=fsdfsdfdf&src_url=fsdfdsfsdf
+This will invoked if different api id is tried to access your server. 
+This is list of action part:
+## ACCESS_DENIED
+This will invoked if different api id is tried to access your server. 
+### src_name
+This will include service name who tried to access your server.
+### src_url
+This will include service url who tried to access your server.
+## MIGRATE_DENIED
+This will invoked if someone tried to migrate your server but failed because migrate is not enabled.
+### src_name
+This will include service name who tried to migrate your server.
+### src_url
+This will include service url who tried to migrate your server.
+## MIGRATE_SUCCESS
+This will invoked if your server was migrated.
+### src_name
+This will include service name who migrated your server.
+### src_url
+This will include service url who migrated your server.
